@@ -9,19 +9,47 @@
 
 
 
-$ whoami
+Last login: today on github.com
+
+shreyas@github:~$ whoami
 Shreyas Shinde
 
-$ role
-Backend & DevOps Engineer
+shreyas@github:~$ hostnamectl
 
-$ stack
-Python • AWS • Kubernetes • Terraform
+ Operating System : Backend & DevOps Engineer
+ Deployment       : Virasaa Techlabs
+ Location         : Pune, India
 
-$ currently
-Building cloud-native backend systems
+shreyas@github:~$ tree ~/skills -L 2
 
-$ contact
-www.linkedin.com/in/shreyas-shinde-a04530258
-shreyas.stark24@gmail.com
-``` |
+skills
+├── languages
+│   ├── Python
+│   ├── TypeScript
+│   ├── SQL
+│   └── Bash
+├── backend
+│   ├── FastAPI
+│   ├── Express
+│   └── REST APIs
+├── cloud
+│   ├── AWS
+│   ├── Docker
+│   ├── Kubernetes
+│   └── Terraform
+└── automation
+    ├── GitHub Actions
+    ├── GitLab CI/CD
+    └── Jenkins
+
+shreyas@github:~$ tail -f ~/currently.log
+
+[INFO] Building cloud-native backend systems
+[INFO] Automating infrastructure with Terraform
+[INFO] Learning Go & AI Infrastructure
+
+shreyas@github:~$ cat ~/.contact
+
+github    github.com/00-Shreyas-00
+linkedin  linkedin.com/in/shreyas-shinde-a04530258
+email     shreyas.stark24@gmail.com
