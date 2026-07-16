@@ -1,3 +1,4 @@
+```console
                 .--.
                |o_o |
                |:_/ |
@@ -7,7 +8,7 @@
             \___)=(___/
 
 
-```console
+
 $ whoami
 Shreyas Shinde
 
